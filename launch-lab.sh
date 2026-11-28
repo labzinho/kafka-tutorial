@@ -2,7 +2,7 @@
 # ==============================================================================
 # Script de Provisionamento Automático - Laboratório Apache Kafka (KRaft + Python)
 # Autor: Prof. Barbosa (infobarbosa@gmail.com)
-# Repositório: https://github.com/infobarbosa/kafka-tutorial
+# Repositório: https://github.com/labzinho/kafka-tutorial
 # ==============================================================================
 
 set -euo pipefail
@@ -201,7 +201,7 @@ docker run -d \
   --stop-timeout 60 \
   -p 8080:8080 \
   -v /home/ubuntu/workspace:/home/barbosa/project \
-  ghcr.io/infobarbosa/kafka-lab-docker-image:latest
+  ghcr.io/labzinho/kafka-lab-docker-image:latest
 '
 
 # O LabInstanceProfile existe automaticamente no AWS Academy; em contas AWS pessoais é opcional.

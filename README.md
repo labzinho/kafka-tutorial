@@ -92,7 +92,7 @@ A instância executa um único container Docker (`kafka-lab`) com:
 ### Passo 2: Executar o script de provisionamento
 No terminal do CloudShell, execute:
 ```sh
-curl -sS https://raw.githubusercontent.com/infobarbosa/kafka-tutorial/master/launch-lab.sh | bash
+curl -sS https://raw.githubusercontent.com/labzinho/kafka-tutorial/master/launch-lab.sh | bash
 ```
 
 O script realizará automaticamente:
@@ -1277,7 +1277,7 @@ Fora do horário de aula, o mesmo ambiente roda em qualquer máquina com **Docke
 
 Clone o repositório e inicie o container com o `compose.yaml` na raiz:
 ```sh
-git clone https://github.com/infobarbosa/kafka-tutorial.git
+git clone https://github.com/labzinho/kafka-tutorial.git
 cd kafka-tutorial
 docker compose up -d
 ```

@@ -2,7 +2,7 @@ services:
   # code-server + cluster Apache Kafka 4.4.0 (3 brokers KRaft) + Python (confluent-kafka)
   kafka-lab:
     container_name: kafka-lab
-    image: ghcr.io/infobarbosa/kafka-lab-docker-image:latest
+    image: ghcr.io/labzinho/kafka-lab-docker-image:latest
     stop_grace_period: 60s
     ports:
       - "8080:8080"
